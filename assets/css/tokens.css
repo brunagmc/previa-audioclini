@@ -1,0 +1,32 @@
+/* Gerado pelo IAgo a partir de docs/07-design-system.json. Não edite à mão: rode iago_aplicar_design. */
+:root {
+  --c-primary: #007A93;
+  --c-primary-hover: #086B80;
+  --c-primary-soft: #E6F5F8;
+  --c-on-primary: #ffffff;
+  --c-accent: #006F5A;
+  --c-text: #23323A;
+  --c-text-muted: #5B6B72;
+  --c-surface: #FFFFFF;
+  --c-surface-alt: #EEF7F9;
+  --c-dark: #0B2A33;
+  --c-border: #D6E4E8;
+  --c-success: #1E6B4A;
+  --c-error: #B42318;
+  --c-focus: #086B80;
+
+  --f-heading: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --fs-h1: clamp(1.6rem, 0.9rem + 3vw, 3.5rem);
+  --fs-h2: clamp(1.65rem, 1.3rem + 1.6vw, 2.5rem);
+  --fs-h3: clamp(1.25rem, 1.12rem + 0.6vw, 1.5rem);
+  --fs-h4: 1.125rem;
+  --fs-body: clamp(1rem, 0.97rem + 0.15vw, 1.0625rem);
+  --fs-small: .875rem;
+
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 16px;
+  --r-full: 999px;
+  --w-max: 1200px;
+}
