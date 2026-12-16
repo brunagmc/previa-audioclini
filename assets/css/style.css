@@ -700,4 +700,4 @@ main:has(> .inst-topo) > .breadcrumb a { color: #8FE1F0; }
 /* cabeçalho com Contato no menu: o logo não encolhe */
 .site-header .logo { flex-shrink: 0; }
 .site-header .logo img { max-width: none; flex-shrink: 0; }
-@media (min-width: 1321px) { .nav-list { gap: 0; } .nav-link { padding-inline: 8px; font-size: .9375rem; } .nav-cta { padding-inline: 18px; } .nav-wrap { gap: 12px; } }
+@media (min-width: 1321px) { .nav-list { gap: 0; } .nav-link { padding-inline: 8px; font-size: .9375rem; } .nav-cta { padding-inline: 14px; } .nav-wrap { gap: 12px; } }
